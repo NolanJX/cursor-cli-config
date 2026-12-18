@@ -1,3 +1,5 @@
+> ⚠️ **This project has moved to [NolanJX/agent-config](https://github.com/NolanJX/agent-config).**
+
 # cursor-cli-config
 
 My personal Cursor CLI configuration.
